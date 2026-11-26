@@ -1,0 +1,137 @@
+
+<script>
+    import menu from "../../lib/data/menu.json"
+
+    let seccionActiva = $state('pollo_a_la_brasa');
+
+    const secciones = Object.entries(menu)
+        .filter(([clave]) => clave !== 'moneda');
+
+    const fondosSecciones = {
+        pollo_a_la_brasa: 'pollobrasa.jpg',
+        platos_personales: 'platos.jpg',
+        desayunos: 'desayunos.jpg',
+        postres: 'postres.jpg',
+        bebidas: 'bebidas.jpg'
+    };
+
+    function navegarSeccion(clave) {
+        seccionActiva = clave;
+
+        document.getElementById(clave)?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        });
+    }
+
+    function formatearPrecio(precio) {
+        return new Intl.NumberFormat('es-ES', {
+            style: 'currency',
+            currency: menu.moneda
+        }).format(precio);
+    }
+</script>
+
+<svelte:head>
+    <title>Nuestra carta | Don D'Ale</title>
+    <meta
+        name="description"
+        content="Descubre nuestra carta de pollo a la brasa y platos personales."
+    />
+</svelte:head>
+
+<div class="max-w-3xl mx-auto px-5 py-10 ">
+
+    <header class="text-center mb-10">
+        <p class="text-red-600 font-bold text-sm tracking-[0.25em] uppercase">
+            Don D'Ale
+        </p>
+
+        <h1 class="text-4xl font-black text-gray-900 mt-2">
+            Nuestra carta
+        </h1>
+
+        <p class="text-gray-500 mt-3">
+            Descubre nuestros platos y disfruta del auténtico sabor.
+        </p>
+    </header>
+
+    <!-- NAVEGACIÓN DE CATEGORÍAS -->
+    <nav class="sticky top-0 z-30 bg-white py-4 mb-8 border-b border-gray-200">
+        <div class="flex gap-3 overflow-x-auto">
+            {#each secciones as [clave, seccion]}
+                <button
+                    onclick={() => navegarSeccion(clave)}
+                    class="shrink-0 px-5 py-3 rounded-full font-bold text-sm
+                    transition-all duration-300
+                    {seccionActiva === clave
+                        ? 'bg-red-600 text-white shadow-md'
+                        : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}"
+                >
+                    {seccion.nombre}
+                </button>
+            {/each}
+        </div>
+    </nav>
+
+    <!-- PRODUCTOS -->
+    <div class="space-y-14">
+
+        {#each secciones as [clave, seccion]}
+            <section id={clave} class="scroll-mt-28">
+    
+                <div
+    class="mb-6 p-6 rounded-2xl bg-cover bg-center relative overflow-hidden"
+    style:background-image="url('/images/{fondosSecciones[clave]}')"
+>
+    <!-- Capa oscura para destacar el texto -->
+    <div class="absolute inset-0 bg-black/50"></div>
+
+                    <div class="relative z-10">
+                        <h2 class="text-2xl font-black text-white">
+                            {seccion.nombre}
+                        </h2>
+
+                        <div class="w-16 h-1 bg-red-500 mt-3 rounded-full"></div>
+                    </div>
+                </div>
+    
+                <!-- PRODUCTOS CON FONDO SEGÚN CATEGORÍA -->
+                <div class="divide-y divide-gray-200">
+
+                    {#each seccion.productos as producto}
+                        <article class="py-5 flex justify-between gap-4">
+                
+                            <div class="flex-1 min-w-0">
+                                <h3 class="font-bold text-gray-900 text-lg">
+                                    {producto.nombre}
+                                </h3>
+                
+                                <p class="text-gray-500 text-sm mt-1 leading-relaxed">
+                                    {producto.descripcion}
+                                </p>
+                
+                                {#if producto.observaciones}
+                                    <p class="text-red-600 text-xs font-semibold mt-2">
+                                        {producto.observaciones}
+                                    </p>
+                                {/if}
+                            </div>
+                
+                            <div class="shrink-0">
+                                <span class="font-black text-red-600 whitespace-nowrap">
+                                    {formatearPrecio(producto.precio)}
+                                </span>
+                            </div>
+                
+                        </article>
+                    {/each}
+                
+                </div>
+    
+            </section>
+        {/each}
+    
+    </div>
+
+</div>

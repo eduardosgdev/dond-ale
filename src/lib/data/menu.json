@@ -1,0 +1,96 @@
+
+{
+    "pollo_a_la_brasa": {
+      "nombre": "Pollo a la brasa",
+      "productos": [
+        {
+          "nombre": "Pollo entero",
+          "precio": 25.90,
+          "descripcion": "Patatas, ensalada y salsas."
+        },
+        {
+          "nombre": "Pollo entero familiar",
+          "precio": 25.00,
+          "descripcion": "Patata, ensalada, salsas y bebida familiar.",
+          "observaciones": "Solo llevar."
+        },
+        {
+          "nombre": "Pollo entero con arroz chaufa",
+          "precio": 32.99,
+          "descripcion": "Patata, ensalada, arroz chaufa, salsas y bebida familiar."
+        },
+        {
+          "nombre": "Medio pollo",
+          "precio": 14.90,
+          "descripcion": "Patatas, ensalada y salsas."
+        },
+        {
+          "nombre": "Medio pollo con arroz chaufa",
+          "precio": 19.90,
+          "descripcion": "Patatas, arroz chaufa, ensalada y salsas."
+        },
+        {
+          "nombre": "Cuarto de pollo",
+          "precio": 9.90,
+          "descripcion": "Patatas, ensalada y salsas."
+        }
+      ]
+    },
+    "platos_personales": {
+      "nombre": "Platos personales",
+      "productos": [
+        {
+          "nombre": "Arroz chaufa",
+          "precio": 10.99,
+          "descripcion": "Arroz blanco salteado con salsa de soja, tortilla de huevo y salchicha en cuadros."
+        },
+        {
+          "nombre": "Lomo saltado",
+          "precio": 13.90,
+          "descripcion": "Tiras de ternera salteadas en salsa de soja con tomates y cebolla, servido con patatas fritas y arroz blanco."
+        },
+        {
+          "nombre": "Salchipapas",
+          "precio": 9.00,
+          "descripcion": "Salchicha Frankfurt, patatas y salsas a elegir."
+        },
+        {
+          "nombre": "Salchibrasa",
+          "precio": 11.90,
+          "descripcion": "Salchicha Frankfurt, patatas, 1/8 de pollo a la brasa y salsas a elegir."
+        },
+        {
+          "nombre": "Pollo broaster",
+          "precio": 11.90,
+          "descripcion": "1/4 de pollo aliñado con salsa de la casa, patatas fritas, ensalada y salsas a elegir."
+        },
+        {
+          "nombre": "Chuletón / Entrecot",
+          "precio": 11.99,
+          "descripcion": "Filete de cerdo o filete de ternera aliñado con especias, patatas fritas, ensalada, arroz blanco y salsas a elegir."
+        },
+        {
+          "nombre": "Mostrito",
+          "precio": 12.99,
+          "descripcion": "1/4 de pollo a la brasa, patatas y arroz chaufa."
+        },
+        {
+          "nombre": "Chaufipobre",
+          "precio": 12.00,
+          "descripcion": "Arroz chaufa, patatas, plátano frito y su huevito huerfanito."
+        },
+        {
+          "nombre": "Salchi Royal",
+          "precio": 12.00,
+          "descripcion": "Salchichas Frankfurt, patatas, queso y huevito huerfanito."
+        },
+        {
+          "nombre": "Salchipobre",
+          "precio": 12.00,
+          "descripcion": "Salchichas Frankfurt, patatas, plátanos fritos y huevito huerfanito."
+        }
+      ]
+    },
+    "moneda": "EUR"
+  }
+  
