@@ -5,7 +5,7 @@
             titulo: "Contacta por WhatsApp",
             descripcion: "¿Tienes alguna consulta o quieres realizar un pedido? Escríbenos directamente por WhatsApp. Estaremos encantados de atenderte.",
             textoBoton: "Escribir por WhatsApp",
-            enlace: "https://wa.me/34641378702",
+            enlace: "https://wa.me/34641378602",
             icono: "whatsapp",
             color: "bg-green-600",
             fondo: "bg-green-50"
