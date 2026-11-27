@@ -4,10 +4,11 @@
 
     const enlaces = [
         { nombre: 'Inicio', ruta: '/' },
-        { nombre: 'Menú', ruta: '/menu' },
+        { nombre: 'Carta', ruta: '/menu' },
+        { nombre: 'Menú', ruta: '/menudia' },
         { nombre: 'Contacto', ruta: '/contacto' },
-        { nombre: 'About Us', ruta: '/aboutUs' },
-        { nombre: 'Reseñas', ruta: '/resenas' }
+        { nombre: 'About Us', ruta: '/nosotros' },
+        
     ];
 
     function cerrarMenu() {

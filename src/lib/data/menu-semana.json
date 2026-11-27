@@ -1,0 +1,44 @@
+{
+  "nombre": "El menú de la semana",
+  "horario": {
+    "desde": "13:00",
+    "hasta": "18:00"
+  },
+  "precio": 13.9,
+  "moneda": "EUR",
+  "incluye": [
+    "Bebida",
+    "Postre"
+  ],
+  "dias": [
+    {
+      "dia": "Lunes",
+      "plato": "Pollo saltado",
+      "imagen": "/images/menu/lunes.png"
+    },
+    {
+      "dia": "Martes",
+      "plato": "Tallarín saltado de pollo",
+      "imagen": "/images/menu/martes.png"
+    },
+    {
+      "dia": "Miércoles",
+      "plato": "Tallarín verde con chuleta",
+      "imagen": "/images/menu/miercoles.png"
+    },
+    {
+      "dia": "Jueves",
+      "plato": "Pollo broaster con patatas y ensalada",
+      "imagen": "/images/menu/jueves.png"
+    },
+    {
+      "dia": "Viernes",
+      "plato": "Don Ale parrillero",
+      "imagen": "/images/menu/viernes.png"
+    }
+  ],
+  "observaciones": [
+    "Menú disponible desde las 13:00 hasta las 18:00.",
+    "Todos los menús incluyen bebida y postre."
+  ]
+}

@@ -1,96 +1,412 @@
-
 {
-    "pollo_a_la_brasa": {
-      "nombre": "Pollo a la brasa",
-      "productos": [
-        {
-          "nombre": "Pollo entero",
-          "precio": 25.90,
-          "descripcion": "Patatas, ensalada y salsas."
-        },
-        {
-          "nombre": "Pollo entero familiar",
-          "precio": 25.00,
-          "descripcion": "Patata, ensalada, salsas y bebida familiar.",
-          "observaciones": "Solo llevar."
-        },
-        {
-          "nombre": "Pollo entero con arroz chaufa",
-          "precio": 32.99,
-          "descripcion": "Patata, ensalada, arroz chaufa, salsas y bebida familiar."
-        },
-        {
-          "nombre": "Medio pollo",
-          "precio": 14.90,
-          "descripcion": "Patatas, ensalada y salsas."
-        },
-        {
-          "nombre": "Medio pollo con arroz chaufa",
-          "precio": 19.90,
-          "descripcion": "Patatas, arroz chaufa, ensalada y salsas."
-        },
-        {
-          "nombre": "Cuarto de pollo",
-          "precio": 9.90,
-          "descripcion": "Patatas, ensalada y salsas."
-        }
-      ]
-    },
-    "platos_personales": {
-      "nombre": "Platos personales",
-      "productos": [
-        {
-          "nombre": "Arroz chaufa",
-          "precio": 10.99,
-          "descripcion": "Arroz blanco salteado con salsa de soja, tortilla de huevo y salchicha en cuadros."
-        },
-        {
-          "nombre": "Lomo saltado",
-          "precio": 13.90,
-          "descripcion": "Tiras de ternera salteadas en salsa de soja con tomates y cebolla, servido con patatas fritas y arroz blanco."
-        },
-        {
-          "nombre": "Salchipapas",
-          "precio": 9.00,
-          "descripcion": "Salchicha Frankfurt, patatas y salsas a elegir."
-        },
-        {
-          "nombre": "Salchibrasa",
-          "precio": 11.90,
-          "descripcion": "Salchicha Frankfurt, patatas, 1/8 de pollo a la brasa y salsas a elegir."
-        },
-        {
-          "nombre": "Pollo broaster",
-          "precio": 11.90,
-          "descripcion": "1/4 de pollo aliñado con salsa de la casa, patatas fritas, ensalada y salsas a elegir."
-        },
-        {
-          "nombre": "Chuletón / Entrecot",
-          "precio": 11.99,
-          "descripcion": "Filete de cerdo o filete de ternera aliñado con especias, patatas fritas, ensalada, arroz blanco y salsas a elegir."
-        },
-        {
-          "nombre": "Mostrito",
-          "precio": 12.99,
-          "descripcion": "1/4 de pollo a la brasa, patatas y arroz chaufa."
-        },
-        {
-          "nombre": "Chaufipobre",
-          "precio": 12.00,
-          "descripcion": "Arroz chaufa, patatas, plátano frito y su huevito huerfanito."
-        },
-        {
-          "nombre": "Salchi Royal",
-          "precio": 12.00,
-          "descripcion": "Salchichas Frankfurt, patatas, queso y huevito huerfanito."
-        },
-        {
-          "nombre": "Salchipobre",
-          "precio": 12.00,
-          "descripcion": "Salchichas Frankfurt, patatas, plátanos fritos y huevito huerfanito."
-        }
-      ]
-    },
-    "moneda": "EUR"
-  }
-  
+  "desayunos": {
+    "nombre": "Desayunos",
+    "observaciones": "Todos los desayunos incluyen café o manzanilla.",
+    "productos": [
+      {
+        "nombre": "Pan con chicharrón",
+        "precio": 7.9
+      },
+      {
+        "nombre": "Pan con lomo saltado",
+        "precio": 7.9
+      },
+      {
+        "nombre": "Pan con pollo a la brasa",
+        "precio": 7.5
+      },
+      {
+        "nombre": "Tamal",
+        "precio": 6.5
+      },
+      {
+        "nombre": "Empanada",
+        "precio": 4.9
+      }
+    ]
+  },
+  "batidos_y_zumo": {
+    "nombre": "Batidos y zumo",
+    "productos": [
+      {
+        "nombre": "Batido de lúcuma",
+        "precio": 6.5
+      },
+      {
+        "nombre": "Batido especial",
+        "precio": 6.5,
+        "descripcion": "Papaya, plátano, leche, huevo y miel."
+      },
+      {
+        "nombre": "Batido de fresa con leche",
+        "precio": 6.5,
+        "descripcion": "Fresa, leche y miel."
+      },
+      {
+        "nombre": "Batido de papaya",
+        "precio": 5.5,
+        "descripcion": "Papaya y miel."
+      },
+      {
+        "nombre": "Zumo de naranja",
+        "precio": 3.9
+      }
+    ]
+  },
+  "para_picar": {
+    "nombre": "Para picar",
+    "productos": [
+      {
+        "nombre": "Salchipobre",
+        "precio": 12.9
+      },
+      {
+        "nombre": "Salchi Royal",
+        "precio": 12.9
+      },
+      {
+        "nombre": "Salchibrasa",
+        "precio": 12.9
+      },
+      {
+        "nombre": "Salchialitas",
+        "precio": 12.0
+      },
+      {
+        "nombre": "Alitas acevichadas (8 uds)",
+        "precio": 12.0,
+        "descripcion": "Incluye patatas crujientes."
+      },
+      {
+        "nombre": "Chicharrón de pollo",
+        "precio": 10.9,
+        "descripcion": "Incluye patatas crujientes."
+      },
+      {
+        "nombre": "Alitas BBQ (8 uds)",
+        "precio": 9.9,
+        "descripcion": "Incluye patatas crujientes."
+      },
+      {
+        "nombre": "Salchipapa tradicional",
+        "precio": 9.0
+      },
+      {
+        "nombre": "Tequeños braseros (6 uds)",
+        "precio": 8.9
+      },
+      {
+        "nombre": "Tequeños de queso (6 uds)",
+        "precio": 7.9
+      }
+    ]
+  },
+  "complementos": {
+    "nombre": "Complementos",
+    "productos": [
+      {
+        "nombre": "Porción de patatas",
+        "precio": 6.0
+      },
+      {
+        "nombre": "Porción de ensalada",
+        "precio": 5.5
+      },
+      {
+        "nombre": "Porción a lo pobre",
+        "precio": 5.9,
+        "descripcion": "Incluye plátanos fritos y huevo frito."
+      },
+      {
+        "nombre": "Porción de plátanos fritos",
+        "precio": 4.9
+      },
+      {
+        "nombre": "Porción de salchichas",
+        "precio": 4.9
+      },
+      {
+        "nombre": "Porción de arroz",
+        "precio": 4.5
+      }
+    ]
+  },
+  "platos_criollos_con_pollo": {
+    "nombre": "Platos criollos · Con pollo",
+    "productos": [
+      {
+        "nombre": "Pollo saltado",
+        "precio": 13.9,
+        "descripcion": "Arroz blanco con trozos de pollo salteado en salsa de soja, cebolla y tomate, acompañado con patatas fritas."
+      },
+      {
+        "nombre": "Tallarín saltado",
+        "precio": 15.9,
+        "descripcion": "Trozos de pollo salteados con salsa de soja, cebolla y tomate."
+      },
+      {
+        "nombre": "Arroz chaufa de pollo",
+        "precio": 11.9,
+        "descripcion": "Arroz blanco salteado con trozos de pollo, tortilla de huevo y salchichas, salteado con salsa de soja y secretos Don D'Ale."
+      },
+      {
+        "nombre": "Aeropuerto de pollo",
+        "precio": 14.9,
+        "descripcion": "Arroz blanco salteado con trozos de pollo, salsa de soja, fideos con frejol chino y tortilla de huevo."
+      },
+      {
+        "nombre": "Filete de pollo a la plancha",
+        "precio": 14.9,
+        "descripcion": "Arroz blanco con filete de pollo a la plancha o a la parrilla y su ensalada."
+      }
+    ]
+  },
+  "platos_criollos_con_carne": {
+    "nombre": "Platos criollos · Con carne",
+    "productos": [
+      {
+        "nombre": "Lomo saltado",
+        "precio": 15.9,
+        "descripcion": "Arroz blanco con trozos de res salteado con salsa de soja, cebolla y tomate, acompañado con patatas fritas."
+      },
+      {
+        "nombre": "Chaufilomo",
+        "precio": 16.9,
+        "descripcion": "Arroz chaufa con trozos de res salteado con salsa de soja, cebolla y tomate, acompañado con patatas fritas."
+      },
+      {
+        "nombre": "Tallarín saltado",
+        "precio": 15.9,
+        "descripcion": "Trozos de res salteados con salsa de soja, cebolla y tomate."
+      },
+      {
+        "nombre": "Arroz chaufa de carne",
+        "precio": 14.9,
+        "descripcion": "Arroz blanco salteado con trozos de carne, tortilla de huevo y salchichas, salteado con salsa de soja y secretos Don D'Ale."
+      },
+      {
+        "nombre": "Filete de ternera a la plancha",
+        "precio": 14.9,
+        "descripcion": "Arroz blanco con filete de ternera a la plancha o a la parrilla y su ensalada."
+      }
+    ]
+  },
+  "recomendaciones": {
+    "nombre": "Recomendaciones Don D'Ale",
+    "productos": [
+      {
+        "nombre": "Lomo saltado a lo pobre",
+        "precio": 17.9,
+        "descripcion": "Arroz blanco con trozos de ternero salteado con salsa de soja, cebolla y tomate, acompañado con patatas fritas y huevo frito."
+      },
+      {
+        "nombre": "Don Ale parrillero",
+        "precio": 15.9,
+        "descripcion": "Filete de pollo a la parrilla, salchicha, patatas sancochadas, ensalada, plátano frito y huevo frito."
+      },
+      {
+        "nombre": "Mostri - Broaster",
+        "precio": 15.9,
+        "descripcion": "Pollo empanizado acompañado de arroz chaufa y patatas crujientes."
+      },
+      {
+        "nombre": "Ceviche",
+        "precio": 15.0,
+        "descripcion": "Tiras de pescado fresco aliñadas con jugo de limón y otras especias, acompañadas de camote, choclo y chifles."
+      },
+      {
+        "nombre": "Chicharrones",
+        "precio": 14.9,
+        "descripcion": "Trozos de cerdo marinado con especias, acompañado de camote frito, choclo y zarza criolla."
+      },
+      {
+        "nombre": "Chaufipobre",
+        "precio": 13.9,
+        "descripcion": "Arroz chaufa, patatas, plátano frito y huevito huerfanito."
+      },
+      {
+        "nombre": "Anticuchos",
+        "precio": 12.0,
+        "descripcion": "3 palitos con trozos de corazón marinados, acompañados de patatas doradas y choclo."
+      },
+      {
+        "nombre": "Chuletón",
+        "precio": 12.0,
+        "descripcion": "Filete de cerdo aliñado con especias de la casa, acompañado de patatas fritas, ensalada, arroz blanco y salsa a elegir."
+      },
+      {
+        "nombre": "Pollo broaster",
+        "precio": 12.0,
+        "descripcion": "1/4 de pollo empanizado con patatas crujientes y ensalada."
+      },
+      {
+        "nombre": "Leche de tigre",
+        "precio": 12.0
+      },
+      {
+        "nombre": "Caldo de gallina",
+        "precio": 12.0
+      }
+    ]
+  },
+  "pollo_a_la_brasa": {
+    "nombre": "Pollo a la brasa",
+    "productos": [
+      {
+        "nombre": "Pollo a la brasa familiar",
+        "precio": 38.9,
+        "descripcion": "Incluye patatas, ensalada, salsas, arroz chaufa y bebida familiar.",
+        "observaciones": "Solo válido de martes a viernes."
+      },
+      {
+        "nombre": "Pollo a la brasa entero",
+        "precio": 28.9,
+        "descripcion": "Incluye patatas, ensalada y salsas."
+      },
+      {
+        "nombre": "1/2 pollo a la brasa",
+        "precio": 16.9,
+        "descripcion": "Incluye patatas, ensalada y salsas."
+      },
+      {
+        "nombre": "1/2 pollo a la brasa con arroz chaufa",
+        "precio": 22.9,
+        "descripcion": "Incluye porción de arroz chaufa, patatas y ensalada."
+      },
+      {
+        "nombre": "Mostrito con pollo a la brasa",
+        "precio": 13.9,
+        "descripcion": "Incluye 1/4 de pollo a la brasa, patatas, arroz chaufa y salsas."
+      },
+      {
+        "nombre": "1/4 pollo a la brasa",
+        "precio": 10.5,
+        "descripcion": "Incluye patatas, ensalada y salsas."
+      }
+    ]
+  },
+  "bebidas_naturales": {
+    "nombre": "Bebidas naturales",
+    "productos": [
+      {
+        "nombre": "Limonada frozen",
+        "precio": 12.0
+      },
+      {
+        "nombre": "Maracuyá (jarra)",
+        "precio": 10.5
+      },
+      {
+        "nombre": "Chicha morada (jarra)",
+        "precio": 10.5,
+        "descripcion": "Refresco a base de maíz morado, hervido con canela y clavo de olor, con un toque de limón."
+      },
+      {
+        "nombre": "Emoliente (jarra)",
+        "precio": 10.5,
+        "descripcion": "Infusión a base de hierbas, con un toque de limón, con propiedades medicinales."
+      },
+      {
+        "nombre": "Vaso de chicha / maracuyá / emoliente",
+        "precio": 3.5
+      }
+    ]
+  },
+  "postres": {
+    "nombre": "Postres",
+    "productos": [
+      {
+        "nombre": "Tarta 3 leches / chocolate / helada",
+        "precio": 6.0
+      },
+      {
+        "nombre": "Cheese cake de maracuyá / lúcuma",
+        "precio": 6.0
+      },
+      {
+        "nombre": "Gelatina / flan",
+        "precio": 2.5
+      },
+      {
+        "nombre": "Alfajores",
+        "precio": 2.5
+      }
+    ]
+  },
+  "refrescos": {
+    "nombre": "Refrescos",
+    "productos": [
+      {
+        "nombre": "Inca Kola familiar 2.5L",
+        "precio": 12.0
+      },
+      {
+        "nombre": "Inca Kola 1.5L",
+        "precio": 9.5
+      },
+      {
+        "nombre": "Inca Kola gordita 650ml",
+        "precio": 7.5
+      },
+      {
+        "nombre": "Coca Cola 2L / Sprite / Inticola",
+        "precio": 7.5
+      },
+      {
+        "nombre": "Inca Kola 300ml",
+        "precio": 3.5
+      },
+      {
+        "nombre": "Aquarius / Nestea lata",
+        "precio": 3.0
+      },
+      {
+        "nombre": "Coca Cola / Fanta",
+        "precio": 2.9
+      },
+      {
+        "nombre": "Agua mineral",
+        "precio": 2.0
+      }
+    ]
+  },
+  "cervezas": {
+    "nombre": "Cervezas",
+    "productos": [
+      {
+        "nombre": "Cuzqueña / Pilsen",
+        "precio": 4.5
+      },
+      {
+        "nombre": "Copa de cerveza",
+        "precio": 3.5
+      },
+      {
+        "nombre": "Botellín Heineken / Corona / Mahou",
+        "precio": 2.5
+      }
+    ]
+  },
+  "cocteles": {
+    "nombre": "Cócteles",
+    "productos": [
+      {
+        "nombre": "Corona margarita",
+        "precio": 8.5
+      },
+      {
+        "nombre": "Cóctel pisco sour",
+        "precio": 8.0
+      },
+      {
+        "nombre": "Maracuyá sour",
+        "precio": 8.0
+      },
+      {
+        "nombre": "Copa tinto de verano",
+        "precio": 3.5
+      }
+    ]
+  },
+  "moneda": "EUR"
+}

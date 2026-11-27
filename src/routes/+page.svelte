@@ -6,8 +6,12 @@
 
     const enlaces = [
         {
-            nombre: "MENÚ",
+            nombre: "CARTA",
             ruta: "/menu"
+        },
+        {
+            nombre: "MENÚ DEL DIA",
+            ruta: "/menudia"
         },
         {
             nombre: "CONTACTO",
@@ -15,12 +19,9 @@
         },
         {
             nombre: "ABOUT US",
-            ruta: "/aboutUs"
-        },
-        {
-            nombre: "RESEÑAS",
-            ruta: "/resenas"
+            ruta: "/nosotros"
         }
+        
     ];
 
     onMount(() => {
@@ -43,9 +44,9 @@
     <!-- PANTALLA DE CARGA -->
     <div class="fixed inset-0 z-[9999] flex items-center justify-center bg-white">
         <img
-            src="/images/logo.jpg"
+            src="/images/logo1.jpg"
             alt="Logo del restaurante"
-            class="w-full h-full object-contain"
+            class="w-full h-full xl:object-contain"
         />
     </div>
 

@@ -3,17 +3,35 @@
     import menu from "../../lib/data/menu.json"
 
     let seccionActiva = $state('pollo_a_la_brasa');
+    const pollo = "/images/polli.png";
 
     const secciones = Object.entries(menu)
         .filter(([clave]) => clave !== 'moneda');
 
-    const fondosSecciones = {
-        pollo_a_la_brasa: 'pollobrasa.jpg',
-        platos_personales: 'platos.jpg',
-        desayunos: 'desayunos.jpg',
-        postres: 'postres.jpg',
-        bebidas: 'bebidas.jpg'
-    };
+   const fondosSecciones = {
+    // Desayunos y bebidas
+    desayunos: 'desayunos.jpg',
+    batidos_y_zumo: 'zumos.png',
+
+    // Entrantes
+    para_picar: 'picar.jpg',
+    complementos: 'platos.png',
+
+    // Platos principales
+    platos_criollos_con_pollo: 'platos2.png',
+    platos_criollos_con_carne: 'platos1.png',
+    recomendaciones: 'recomendaciones.png',
+
+    // Pollo a la brasa
+    pollo_a_la_brasa: 'pollobrasa.jpg',
+
+    // Bebidas y postres
+    bebidas_naturales: 'chicha.png',
+    postres: 'postres.png',
+    refrescos: 'refrescos.png',
+    cervezas: 'cerveza.png',
+    cocteles: 'cocktail.png'
+};
 
     function navegarSeccion(clave) {
         seccionActiva = clave;
@@ -43,17 +61,25 @@
 <div class="max-w-3xl mx-auto px-5 py-10 ">
 
     <header class="text-center mb-10">
+
         <p class="text-red-600 font-bold text-sm tracking-[0.25em] uppercase">
             Don D'Ale
         </p>
-
+    
+        <img
+            src={pollo}
+            alt="Pollo Don D'Ale"
+            class="w-36 h-36 object-contain mx-auto mt-3"
+        />
+    
         <h1 class="text-4xl font-black text-gray-900 mt-2">
             Nuestra carta
         </h1>
-
+    
         <p class="text-gray-500 mt-3">
             Descubre nuestros platos y disfruta del auténtico sabor.
         </p>
+    
     </header>
 
     <!-- NAVEGACIÓN DE CATEGORÍAS -->
@@ -74,27 +100,25 @@
         </div>
     </nav>
 
-    <!-- PRODUCTOS -->
-    <div class="space-y-14">
+                    <!-- PRODUCTOS -->
+                    <div class="space-y-14">
 
-        {#each secciones as [clave, seccion]}
-            <section id={clave} class="scroll-mt-28">
-    
-                <div
-    class="mb-6 p-6 rounded-2xl bg-cover bg-center relative overflow-hidden"
-    style:background-image="url('/images/{fondosSecciones[clave]}')"
->
-    <!-- Capa oscura para destacar el texto -->
-    <div class="absolute inset-0 bg-black/50"></div>
-
-                    <div class="relative z-10">
-                        <h2 class="text-2xl font-black text-white">
-                            {seccion.nombre}
-                        </h2>
-
-                        <div class="w-16 h-1 bg-red-500 mt-3 rounded-full"></div>
-                    </div>
-                </div>
+                        {#each secciones as [clave, seccion]}
+                            <section id={clave} class="scroll-mt-28">
+                    
+                                <div
+                                class="mb-6 h-38 rounded-2xl  bg-center relative overflow-hidden"
+                                style:background-image={`url('/images/${fondosSecciones[clave]}')`}
+                            >
+                                <!-- Capa oscura -->
+                                <div class="absolute inset-0 bg-black/50"></div>
+                            
+                                <div class="relative z-10 p-6">
+                                    <h2 class="text-2xl font-black text-white">
+                                        {seccion.nombre}
+                                    </h2>
+                                </div>
+                            </div>
     
                 <!-- PRODUCTOS CON FONDO SEGÚN CATEGORÍA -->
                 <div class="divide-y divide-gray-200">
