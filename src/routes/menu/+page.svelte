@@ -1,6 +1,7 @@
 
 <script>
     import menu from "../../lib/data/menu.json"
+    import Carrusel from "../../components/Carrusel.svelte";
 
     let seccionActiva = $state('pollo_a_la_brasa');
     const pollo = "/images/polli.png";
@@ -27,10 +28,10 @@
 
     // Bebidas y postres
     bebidas_naturales: 'chicha.png',
-    postres: 'postres.png',
-    refrescos: 'refrescos.png',
-    cervezas: 'cerveza.png',
-    cocteles: 'cocktail.png'
+    postres: 'chocolate.jpg',
+    refrescos: 'inca.webp',
+    cervezas: 'cerveza.webp',
+    cocteles: 'cocktail.jpg'
 };
 
     function navegarSeccion(clave) {
@@ -49,7 +50,7 @@
         }).format(precio);
     }
 </script>
-
+<Carrusel />
 <svelte:head>
     <title>Nuestra carta | Don D'Ale</title>
     <meta
@@ -59,7 +60,7 @@
 </svelte:head>
 
 <div class="max-w-3xl mx-auto px-5 py-10 ">
-
+    
     <header class="text-center mb-10">
 
         <p class="text-red-600 font-bold text-sm tracking-[0.25em] uppercase">
@@ -79,6 +80,7 @@
         <p class="text-gray-500 mt-3">
             Descubre nuestros platos y disfruta del auténtico sabor.
         </p>
+        
     
     </header>
 
@@ -107,7 +109,7 @@
                             <section id={clave} class="scroll-mt-28">
                     
                                 <div
-                                class="mb-6 h-38 rounded-2xl  bg-center relative overflow-hidden"
+                                class="mb-6 h-38 rounded-2xl bg-cover bg-no-repeat  bg-center relative overflow-hidden"
                                 style:background-image={`url('/images/${fondosSecciones[clave]}')`}
                             >
                                 <!-- Capa oscura -->
@@ -155,7 +157,7 @@
     
             </section>
         {/each}
-    
+     
     </div>
 
 </div>

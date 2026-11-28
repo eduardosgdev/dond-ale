@@ -79,7 +79,7 @@
                     {/each}
 
                     <a
-                        href="https://wa.me/34641378702"
+                        href="https://wa.me/34641378602"
                         target="_blank"
                         rel="noopener noreferrer"
                         aria-label="WhatsApp"
@@ -92,7 +92,7 @@
 
                 <p class="text-gray-400 text-sm mt-6">
                     <i class="fa-solid fa-phone text-red-500 mr-2"></i>
-                    +34 641 378 702
+                    +34 641 378 602
                 </p>
 
             </div>

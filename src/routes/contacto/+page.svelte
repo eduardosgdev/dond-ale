@@ -29,6 +29,8 @@
             fondo: "bg-red-50"
         }
     ];
+
+    const pollo = "/images/polli.png";
 </script>
 
 <svelte:head>
@@ -48,6 +50,11 @@
             <p class="text-red-600 font-semibold uppercase tracking-[0.2em] text-sm mb-3">
                 Don D'Ale
             </p>
+            <img
+                    src={pollo}
+                    alt="Don D'Ale"
+                    class="w-28 h-28 object-contain mx-auto sm:mx-0 mb-4"
+                />
 
             <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
                 Estamos en contacto
