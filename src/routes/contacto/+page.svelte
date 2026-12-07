@@ -34,7 +34,7 @@
 </script>
 
 <svelte:head>
-    <title>Contacto | Don D'Ale</title>
+    <title>Contacto | DonD'Ale</title>
     <meta
         name="description"
         content="Contacta con Don D'Ale por WhatsApp, pide a través de Uber Eats o comparte tu opinión en Google."

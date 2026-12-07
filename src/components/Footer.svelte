@@ -6,12 +6,12 @@
         {
             nombre: "Instagram",
             icono: "fa-instagram",
-            enlace: "https://www.instagram.com/"
+            enlace: "https://www.instagram.com/dondealeenmadrid?hvrq=bzhrcjViNmd4NDJq"
         },
         {
             nombre: "TikTok",
             icono: "fa-tiktok",
-            enlace: "https://www.tiktok.com/"
+            enlace: "https://www.tiktok.com/@dondaleenmadrid?_r=1&_t=ZG-9C2R1S2KUKH"
         }
     ];
 
@@ -41,7 +41,7 @@
                 />
 
                 <h2 class="text-2xl font-bold mb-3">
-                    Don <span class="text-red-500">D'Ale</span>
+                    DonD <span class="text-red-500">'Ale</span>
                 </h2>
 
                 <p class="text-gray-400 leading-relaxed text-sm max-w-xs mx-auto sm:mx-0">
@@ -105,7 +105,7 @@
             <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center">
 
                 <p class="text-gray-500 text-xs">
-                    © {new Date().getFullYear()} Don D'Ale. Todos los derechos reservados.
+                    © {new Date().getFullYear()} DonD'Ale. Todos los derechos reservados.
                 </p>
 
                 <p class="text-gray-500 text-xs">

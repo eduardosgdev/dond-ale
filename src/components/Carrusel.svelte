@@ -36,7 +36,7 @@
 
 <section class="w-full ">
 
-    <div class="relative w-full h-[120px] sm:h-[380px] md:h-[480px] overflow-hidden shadow-lg">
+    <div class="relative w-full h-[180px] sm:h-[380px] md:h-[480px] overflow-hidden shadow-lg">
 
         <!-- IMÁGENES -->
         {#each imagenes as imagen, i}

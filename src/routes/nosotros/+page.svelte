@@ -39,7 +39,7 @@
         </p>
 
         <h1 class="text-4xl sm:text-5xl font-extrabold text-gray-900 mb-6">
-            Bienvenidos a <span class="text-red-600">Don D'Ale</span>
+            Bienvenidos a <span class="text-red-600">DonD'Ale</span>
         </h1>
 
         <img
